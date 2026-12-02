@@ -78,7 +78,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.35fr .85fr;
   gap:48px;align-items:center;padding:70px 0 64px}
 .masthead{font-weight:800;font-stretch:84%;text-transform:uppercase;letter-spacing:-.005em;
-  line-height:.92;font-size:clamp(2.4rem,1.3rem + 4.4vw,5rem);color:#fff}
+  line-height:.94;font-size:clamp(2rem,1.3rem + 2.6vw,3.6rem);color:#fff}
 .masthead .ln{display:block;overflow:hidden}
 .role{margin-top:22px;font-size:clamp(1.05rem,.9rem + .7vw,1.4rem);font-weight:600;color:#fff}
 .role .sbar{margin-bottom:14px}
@@ -125,8 +125,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 
 /* ---- Closing note ------------------------------------------ */
 .note{padding:72px 0}
-.note p{font-weight:700;font-stretch:92%;font-size:clamp(1.5rem,1.1rem + 1.6vw,2.4rem);
-  line-height:1.16;max-width:20ch}
+.note p{font-weight:700;font-stretch:92%;font-size:clamp(1.3rem,1.05rem + 1vw,1.85rem);
+  line-height:1.2;max-width:24ch}
 .note p .hl{background:linear-gradient(transparent 62%,rgba(90,43,255,.18) 0);padding:0 2px}
 .note a{display:inline-block;margin-top:26px;font-weight:700;color:var(--violet);
   border-bottom:3px solid var(--magenta);padding-bottom:3px}
@@ -135,7 +135,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 /* ---- Interior page head ------------------------------------ */
 .phead{padding:60px 0 0}
 .ptitle{font-weight:800;font-stretch:84%;text-transform:uppercase;letter-spacing:-.005em;
-  line-height:.96;font-size:clamp(1.9rem,1.4rem + 2.2vw,3.2rem);color:var(--ink)}
+  line-height:1;font-size:clamp(1.6rem,1.3rem + 1.3vw,2.4rem);color:var(--ink)}
 .plead{margin-top:24px;font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);line-height:1.42;
   font-weight:450;max-width:60ch;color:#2a2235}
 .rule{height:6px;border-radius:3px;background:var(--grad);margin-top:34px;width:100%}
@@ -208,7 +208,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .defrow .v a:hover{color:var(--magenta);border-color:var(--magenta)}
 
 .lead-block{padding:50px 0 8px;max-width:58ch}
-.lead-block h2{font-weight:800;font-stretch:86%;text-transform:uppercase;font-size:clamp(1.6rem,1.2rem + 1.6vw,2.4rem);line-height:1;color:var(--ink)}
+.lead-block h2{font-weight:800;font-stretch:86%;text-transform:uppercase;font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem);line-height:1;color:var(--ink)}
 .lead-block .sbar{margin-top:16px}
 .lead-block p{margin-top:18px;font-size:1.1rem;line-height:1.45}
 .lead-block .where{margin-top:14px;color:var(--muted);font-size:.95rem}
