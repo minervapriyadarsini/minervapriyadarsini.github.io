@@ -135,7 +135,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 /* ---- Interior page head ------------------------------------ */
 .phead{padding:60px 0 0}
 .ptitle{font-weight:800;font-stretch:84%;text-transform:uppercase;letter-spacing:-.005em;
-  line-height:.92;font-size:clamp(2.6rem,1.6rem + 4.6vw,5.5rem);color:var(--ink)}
+  line-height:.96;font-size:clamp(1.9rem,1.4rem + 2.2vw,3.2rem);color:var(--ink)}
 .plead{margin-top:24px;font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);line-height:1.42;
   font-weight:450;max-width:60ch;color:#2a2235}
 .rule{height:6px;border-radius:3px;background:var(--grad);margin-top:34px;width:100%}
