@@ -106,7 +106,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .index a:nth-child(4) .num{color:var(--cyan)}
 .index .lbl{font-weight:800;font-stretch:88%;text-transform:uppercase;letter-spacing:.01em;
   font-size:clamp(1.2rem,1rem + 1vw,1.7rem);transition:color .15s}
-.index .say{color:#453f54;font-size:1.02rem;font-weight:450;line-height:1.4;text-align:left;max-width:32ch;justify-self:end}
+.index .say{color:#3a3447;font-size:1.15rem;font-weight:450;line-height:1.4;text-align:left;max-width:30ch;justify-self:end}
 
 /* ---- Areas band -------------------------------------------- */
 .areas{margin-top:8px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;
